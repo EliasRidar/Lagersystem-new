@@ -1,0 +1,32 @@
+{
+  "items": {},
+  "categories": [
+    "Waffen",
+    "Drogen",
+    "Materialien"
+  ],
+  "history": {},
+  "users": [],
+  "logs": [],
+  "stats": [],
+  "settings": {
+    "lastUserId": "",
+    "report": {
+      "title": "Lagerbericht",
+      "includeItems": true,
+      "includeDashboard": true,
+      "includeLogs": true,
+      "includeUsers": false,
+      "includeCharts": true,
+      "onlyLowStock": false,
+      "logDays": 30
+    },
+    "webhooks": {
+      "liveMessageId": "1471302397681729781"
+    }
+  },
+  "meta": {
+    "updatedAt": 1770856276428,
+    "updatedBy": "177085456635117583435525787927"
+  }
+}
